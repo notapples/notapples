@@ -3,6 +3,8 @@
 
 Small tools for a nicer web. I build a Windows media downloader and browser userscripts for people who prefer a graphical interface.
 
+[![Download yt-dlp Desktop](https://img.shields.io/badge/Download-yt--dlp%20Desktop%20(Windows)-2ea44f?style=for-the-badge)](https://github.com/notapples/ytdlp-desktop/releases/latest/download/YtDlpDesktop-win-x64.zip) [![Install Frontend Redirect](https://img.shields.io/badge/Install-Frontend%20Redirect-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/notapples/frontend-redirect/main/frontend-redirect.user.js) [![Install Telegram Channel Downloader](https://img.shields.io/badge/Install-Telegram%20Channel%20Downloader-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/notapples/telegram-channel-downloader/main/telegram-channel-downloader.user.js)
+
 ## Which tool do I need?
 
 **[yt-dlp Desktop](https://github.com/notapples/ytdlp-desktop)** — a Windows GUI for downloading videos, audio, playlists and clips, recording livestreams and saving image galleries. [Get the Windows x64 ZIP](https://github.com/notapples/ytdlp-desktop/releases/latest), extract it and run `YtDlpDesktop.exe`.
