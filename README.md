@@ -9,12 +9,12 @@ Small tools for a nicer web. I build a Windows media downloader and browser user
 
 **[yt-dlp Desktop](https://github.com/notapples/ytdlp-desktop)** — a Windows GUI for downloading videos, audio, playlists and clips, recording livestreams and saving image galleries. [Get the Windows x64 ZIP](https://github.com/notapples/ytdlp-desktop/releases/latest), extract it and run `YtDlpDesktop.exe`.
 
-**[Telegram Channel Downloader](https://github.com/notapples/telegram-channel-downloader)** — a Tampermonkey userscript for saving selected channel attachments to a ZIP in Telegram Web K. [Install and choose file types](https://github.com/notapples/telegram-channel-downloader#install).
+**[Telegram Channel Downloader](https://github.com/notapples/telegram-channel-downloader)** — a userscript (recommended: [Violentmonkey](https://violentmonkey.github.io/), open source; also works with Tampermonkey) for saving selected channel attachments to a ZIP in Telegram Web K. [Install and choose file types](https://github.com/notapples/telegram-channel-downloader#install).
 
 
-**[Frontend Redirect](https://github.com/notapples/frontend-redirect)** — a Tampermonkey userscript that redirects popular sites to privacy-friendly frontends. [Install](https://raw.githubusercontent.com/notapples/frontend-redirect/main/frontend-redirect.user.js)
+**[Frontend Redirect](https://github.com/notapples/frontend-redirect)** — a userscript (recommended: [Violentmonkey](https://violentmonkey.github.io/), open source; also works with Tampermonkey) that redirects popular sites to privacy-friendly frontends. [Install](https://raw.githubusercontent.com/notapples/frontend-redirect/main/frontend-redirect.user.js)
 
-**[Who Owns YouTube?](https://github.com/notapples/Who-Owns-YouTube)** — a Tampermonkey userscript that shows a warning triangle beside YouTube channel names when a channel has documented corporate ownership, private-equity backing, a minority investment, a creator buyout, or revenue licensing, with sourced details on hover or click. [Install](https://raw.githubusercontent.com/notapples/Who-Owns-YouTube/main/who-owns-youtube.user.js)
+**[Who Owns YouTube?](https://github.com/notapples/Who-Owns-YouTube)** — a userscript (recommended: [Violentmonkey](https://violentmonkey.github.io/), open source; also works with Tampermonkey) that shows a warning triangle beside YouTube channel names when a channel has documented corporate ownership, private-equity backing, a minority investment, a creator buyout, or revenue licensing, with sourced details on hover or click. [Install](https://raw.githubusercontent.com/notapples/Who-Owns-YouTube/main/who-owns-youtube.user.js)
 
 ## Frequently asked questions
 
@@ -28,7 +28,7 @@ Frontend Redirect opens supported links in alternative frontends. Telegram Chann
 
 ### How can I tell if a YouTube channel is owned by a company or private equity?
 
-Install Who Owns YouTube? in Tampermonkey. It marks 366 channels with documented ownership, investment, buyout, or revenue-licensing deals and shows the party, deal type, date, and sources. No triangle means no documented deal in its list, not proof of independence.
+Install Who Owns YouTube? with [Violentmonkey](https://violentmonkey.github.io/) (recommended, open source) or Tampermonkey. It marks 366 channels with documented ownership, investment, buyout, or revenue-licensing deals and shows the party, deal type, date, and sources. No triangle means no documented deal in its list, not proof of independence.
 
 ## Licenses
 
