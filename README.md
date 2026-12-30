@@ -20,7 +20,7 @@ One Windows desktop app (yt-dlp Desktop) and four browser userscripts. Each proj
 
 ### Are they free and open source?
 
-Yes, they are free to download and use, and the source code is public in each repository. Licenses differ by project, so check the license in the repository you want to reuse.
+Yes. They are free to download and use, the source code is public, and every project is MIT-licensed.
 
 ### How do I install a userscript?
 
